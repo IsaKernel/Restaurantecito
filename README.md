@@ -2,9 +2,8 @@
 
 > **Materia:** Programación Orientada a Objetos  
 > **Semana:** 4 — Características de la POO  
-> **Estudiante:** [Tu nombre completo aquí]  
+> **Estudiante:** Cueva Ochoa Sabrina Isabel   
 
----
 
 ## 📋 Descripción del sistema
 
